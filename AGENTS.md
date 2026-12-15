@@ -347,6 +347,9 @@ cd ~/Documents/github_repositories/custom_bash_commands
 
 ## Maintenance
 
+- Always commit `AGENTS.md` changes in a separate `chore` Conventional
+  Commit containing only `AGENTS.md` changes. Never use `docs` for them.
+
 - After any code or documentation change, re-check this file against the
   repo.
 - Re-scan tracked files and update the file list immediately.
